@@ -28,6 +28,7 @@
 
 | Project | What it is |
 | --- | --- |
+| **[SkyVoice](https://github.com/officialsuhelansari77-pixel/-skyvoice)** | 🎤 Free AI voice agent for Mac, iPhone, Android, Windows and Web — 95 languages, AI Agent Manager, permissions centre and live demo |
 | **WhatsApp Chat** | A full chat app with messaging, groups, status, voice/video calls, password lock and installable PWA for iPhone, Android and web |
 | **My 3D Portfolio** | Responsive portfolio with live 3D playground, themed design and device-size layouts |
 | **Neon City** | GTA-style multiplayer open-world browser game with missions, cars, police chase and leaderboard |
